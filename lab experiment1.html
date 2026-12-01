@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student Activity Portal">
+  <title>Student Activity Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Student Activity Portal</h1>
+    <nav>
+      <a href="#events">Events</a>
+      <a href="#register">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="events">
+      <h2>Upcoming Events</h2>
+      <article>
+        <h3>Tech Fest</h3>
+        <p>Date: December 6</p>
+      </article>
+      <article>
+        <h3>Sports Day</h3>
+        <p>Date: December 20</p>
+      </article>
+    </section>
+
+    <section id="register">
+      <h2>Registration Form</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <br><br>
+
+        <label for="branch">Branch:</label>
+        <select id="branch">
+          <option>CSE</option>
+          <option>ECE</option>
+        </select>
+        <br><br>
+
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender">
+        <label for="female">Female</label>
+        <br><br>
+
+        <p>Activities:</p>
+        <input type="checkbox" id="coding">
+        <label for="coding">Coding</label>
+        <input type="checkbox" id="dance">
+        <label for="dance">Dance</label>
+        <br><br>
+
+        <label for="msg">Message:</label><br>
+        <textarea id="msg" rows="3" cols="30"></textarea>
+        <br><br>
+
+        <button type="submit">Register</button>
+      </form>
+    </section>
+  </main>
+
+  <aside>
+    <p>Registration closes 3 days before the event.</p>
+  </aside>
+
+  <footer>
+    <p>2026 Student Activity Portal</p>
+  </footer>
+
+</body>
+</html>
